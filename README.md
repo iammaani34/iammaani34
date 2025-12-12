@@ -1,16 +1,15 @@
-## Hi there 👋
+# 💫 About Me:
+🔭 I'm currently working on<br>Developing and deploying responsive web applications using the MERN Stack (MongoDB, Express.js, React, Node.js) at Dev Valley Software House and Incubation Centre.<br><br><br><br>Planning and executing multiple end-to-end projects, translating concepts into functional, bug-free software solutions.<br><br>Writing clean, maintainable code and implementing efficient RESTful APIs.<br><br><br>👯 I'm looking to collaborate on<br><br>MERN Stack projects, leveraging my skills in MongoDB, ExpressJS, ReactJS, and NodeJS.<br><br><br>Projects involving B2B2C Multi-Vendor E-Commerce Systems, especially those with integrated supply chains and centralized governance features (like KYC verification).<br><br><br><br>Initiatives focused on Code Quality & API Integration to optimize performance and data handling.<br><br><br>🙏 I'm looking for help with<br>Further mastering advanced Git/Github workflows and collaboration tools.<br><br><br>Deepening my expertise in Docker for containerization.<br><br><br>Exploring complex database optimization techniques in PostgresSql.<br><br><br>🌱 I'm currently learning<br>Expanding my knowledge of different Databases (specifically focusing on MongoDB, MySql, and PostgresSql).<br><br><br>Advanced application of Tailwind CSS and TypeScript in modern web development frameworks.<br><br>Rapid learning agility in a fast-paced incubation environment.<br><br>💬 Ask me about<br><br>Full-Stack Development using the MERN Stack.<br><br><br>The logic behind Dynamic Inventory Synchronization in e-commerce systems.<br><br>How to write clean, efficient code and implement RESTful APIs.<br><br><br>The journey of kickstarting a professional career as a MERN Stack Developer.<br><br>⚡ Fun fact<br>I worked as a Private Tutor for 9th-grade students in Mathematics and Computer Science, successfully balancing this professional responsibility alongside my 12th-grade academic commitments.
 
-<!--
-**iammaani34/iammaani34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# 💻 Tech Stack:
+![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.vercel.app/api?username=iammaani34&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://nirzak-streak-stats.vercel.app/?user=iammaani34&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.vercel.app/api/top-langs/?username=iammaani34&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+[![](https://visitcount.itsvg.in/api?id=iammaani34&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
